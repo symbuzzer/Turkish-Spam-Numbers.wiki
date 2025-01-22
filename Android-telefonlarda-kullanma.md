@@ -1,4 +1,3 @@
-# Android telefonlarda kullanma
 ## 1. Alternatif (Önerilen)
 [SpamBlocker](https://github.com/symbuzzer/Turkish-Spam-Numbers/wiki/SpamBlocker) rehberindeki adımları takip ederek ek bir uygulama yardımıyla kullanabilirsiniz.
 
