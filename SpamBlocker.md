@@ -1,5 +1,5 @@
-- F-Droid uygulaması üzerinden veya [doğrudan bu link üzerinden](https://github.com/aj3423/SpamBlocker/releases/latest/download/app-release.apk) ```SpamBlocker``` uygulamasını indirin.
-- Uygulamaya gerekli izinleri verdikten sonra ```Ayarlar``` sekmesindeki ```İş Akışları``` > ```Yeni``` > ```İçe Aktar``` seçeneğini seçtikten sonra ```Yapılandırma Metni``` yazan yere aşağıdaki kod yapıştırıp ```İçe Aktar``` butonuna basın:
+- F-Droid uygulaması üzerinden veya [doğrudan bu link üzerinden](https://github.com/aj3423/SpamBlocker/releases/latest/download/app-release.apk) ```SpamBlocker``` uygulamasını indirin ve kurun.
+- Uygulamaya çalıştırıp gerekli izinleri verdikten sonra ```Ayarlar``` sekmesindeki ```İş Akışları``` > ```Yeni``` > ```İçe Aktar``` seçeneğini seçtikten sonra ```Yapılandırma Metni``` yazan yere aşağıdaki kod yapıştırıp ```İçe Aktar``` butonuna basın:
 ```
 {
     "id": 3,
