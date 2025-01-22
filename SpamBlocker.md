@@ -40,5 +40,6 @@
 ```
 - Kodu ekledikten sonra yine ```Ayarlar``` sekmesinde en üstten ```Etkinleştir``` seçeneğini aktif edin.
 - ```Etkinleştir``` seçeneği aktif edildikten sonra yeni açılan menüden ```Veritabanı``` seçeneğini aktif edin.
+- Bu işlemden sonra uygulamadan ayrılarak telefonunuzu normal şekilde kullanmaya devam edebilirsiniz.
 
 *Not: Yukarıda belirtilenler Turkish Spam Numbers listesini kullanmak için gerekli minimum ayarlardır.*
