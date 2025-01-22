@@ -4,6 +4,11 @@
 - [Fossify Phone ve Fossify SMS Messenger](https://github.com/symbuzzer/Turkish-Spam-Numbers/wiki/Fossify-Phone-ve-Fossify-SMS-Messenger)  
 -------------------------------------
 
+## Sorumluluk reddi metni
+Yukarıda isimleri belirtilen 3 parti uygulamalar olan SpamBlocker, Fossify Phone ve Fossify SMS Messenger açık kaynak kodlu yazılımlardır. Ancak bunların kullanımından kaynaklanan bütün sorunlarla ilgili olarak bütün sorumluluk size aittir.  
+
+-------------------------------------
+
 ## Katkıda bulunmak istiyorsanız...
 - [Issue](https://github.com/symbuzzer/Turkish-Spam-Numbers/issues) oluşturarak spam listesine eklenmek üzere numara raporlayabilirsiniz.
 - [Issue](https://github.com/symbuzzer/Turkish-Spam-Numbers/issues) oluşturarak spam listesini kullanmak istediğiniz Android ve iOS uygulamalarını iletebilirsiniz.
