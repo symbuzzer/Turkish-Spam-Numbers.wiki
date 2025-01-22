@@ -1,5 +1,6 @@
 ## Spam listesini farklı uygulamalarda kullanma  
-- [Android telefonlarda kullanma](https://github.com/symbuzzer/Turkish-Spam-Numbers/wiki/Android)
+- [Android telefonlarda kullanma](https://github.com/symbuzzer/Turkish-Spam-Numbers/wiki/Android)  
+- [SpamBlocker](https://github.com/symbuzzer/Turkish-Spam-Numbers/wiki/SpamBlocker)
 - [Fossify Phone ve Fossify SMS Messenger](https://github.com/symbuzzer/Turkish-Spam-Numbers/wiki/Fossify)  
 -------------------------------------
 
