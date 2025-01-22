@@ -6,5 +6,5 @@
 
 ## Katkıda bulunmak istiyorsanız...
 - [Issue](https://github.com/symbuzzer/Turkish-Spam-Numbers/issues) oluşturarak spam listesine eklenmek üzere numara raporlayabilirsiniz.
-- [Issue](https://github.com/symbuzzer/Turkish-Spam-Numbers/issues) oluşturarak spam listesini kullanmak istediğiniz android ve ios uygulamalarını iletebilirsiniz.
+- [Issue](https://github.com/symbuzzer/Turkish-Spam-Numbers/issues) oluşturarak spam listesini kullanmak istediğiniz Android ve iOS uygulamalarını iletebilirsiniz.
 - iPhone kullanıyorsanız, spam listesi içe aktarabilen bir arama engelleme uygulaması bildirebilir ve bu uygulama içerisinden örnek olmak üzere en az 3 telefon numarasından oluşan bir spam listesi dışa aktarıp [issue](https://github.com/symbuzzer/Turkish-Spam-Numbers/issues) oluşturarak paylaşabilirsiniz.
